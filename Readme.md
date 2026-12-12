@@ -25,6 +25,10 @@ See the riserpics directory for images of each type of PCIe riser I'm aware of
 ###### lol this was a pain to format
 | Model          | Class                | Generation  | Riser slot type            | Board name | Design | Model | Board code | CPU type               | Chipset | Memory type  | M-key slots | B-key slots | Comment                           |
 |----------------|----------------------|-------------|----------------------------|------------|--------|-------|------------|------------------------|---------|--------------|-------------|-------------|-----------------------------------|
+| M72e Tiny | Entry | Tiny1 | None | | | | | Sandy Bridge / Ivy Bridge era | H61 | 2x DDR3 SO-DIMM | 0 / 0 | 0 / 0 | 2.5-inch SATA storage and Mini PCIe for WLAN. [User guide](docs/Lenovo/ThinkCentre%20M72e%20Tiny%20User%20Guide.pdf#page=27) · [Lenovo datasheet](docs/Lenovo/ThinkCentre%20M72e%20M92%20M92p%20Tiny%20Datasheet.pdf) |
+| M92 / M92p Tiny | Business | Tiny1 | None | | | | | Sandy Bridge / Ivy Bridge era | Q77 | 2x DDR3 SO-DIMM | 0 / 0 | 0 / 0 | 2.5-inch SATA storage and Mini PCIe for WLAN. [M92p user guide](docs/Lenovo/ThinkCentre%20M92p%20Tiny%20User%20Guide.pdf#page=27) · [Lenovo datasheet](docs/Lenovo/ThinkCentre%20M72e%20M92%20M92p%20Tiny%20Datasheet.pdf) |
+| M73 Tiny | Entry | Tiny2 | None | | | | | 4th gen | H81 | 2x DDR3 SO-DIMM | 0 / 0 | 0 / 0 | 2.5-inch SATA storage and Mini PCIe for WLAN. [User guide](docs/Lenovo/ThinkCentre%20M73%20Tiny%20User%20Guide.pdf#page=24) · [Lenovo PSREF](https://psref.lenovo.com/Product/45) |
+| M93 / M93p Tiny | Business | Tiny2 | None | | | | | 4th gen | Q87 | 2x DDR3 SO-DIMM | 0 / 0 | 0 / 0 | 2.5-inch SATA storage and Mini PCIe for WLAN. [User guide](docs/Lenovo/ThinkCentre%20M93%20M93p%20Tiny%20User%20Guide.pdf#page=24) · [Lenovo PSREF](https://psref.lenovo.com/WDProduct/ThinkCentre/ThinkCentre_M93_M93p_Tiny) |
 | M700 Tiny      | Entry, no vPro       | Tiny3       | None                       | IS1XX1H    | LiteON | JC110 |            | 6th gen                | B150    | 2x DDR4 2133 | 1 / 1       | 0 / 0       | Board name also IQ170IH1?         |
 | M710q          | Entry, no vPro       | Tiny4       | Tiny4 x8 unpopulated       | IQ2X0IH    | LiteON | JC113 |            | 6th/7th gen            | B250    | 2x DDR4 2400 non-ECC | 1 / 2  | 0 / 0       | [Intel chipset specs](https://www.intel.com/content/www/us/en/products/sku/98086/intel-b250-chipset/specifications.html) |
 | M720q          | Entry, no vPro       | Tiny5       | Tiny5 x8+4 Gen 3           | IQ3X0IL    | LCFC   | EQ370 | NM-B551    | 8th/9th gen            | B360    | 2x DDR4 2666 non-ECC | 1 / 2  | 0 / 0       | legendary [Intel chipset specs](https://www.intel.com/content/www/us/en/products/compare.html?productIds=201842%2C201841%2C133332%2C201835%2C201834) |
@@ -677,6 +681,13 @@ Dell’s numbered board layouts are linked with their original manual pages for 
 | Dell Pro  | Micro QCM1255      | None                 | ?                          | Wistron  | ?      | ?          | Ryzen 8000GE  | Pro 665 | 2x DDR5 4800 | 2 / 2       | Dell made an AMD one!!! · [Board layout](boardpics/Dell/Pro%20Micro%20QCM1255/micro-qcm1255-system-board-layout.jpg) · [Dell manual, p. 102](https://dl.dell.com/content/manual39398283-dell-pro-micro-qcm1255-owner-s-manual.pdf?language=en-us#page=102) |
 
 
+## Dell Wyse 5070 thin clients
+
+| Model | CPU | Memory | Storage | Card expansion | Chassis (without stand) | Documentation |
+|-------|-----|--------|---------|----------------|-------------------------|---------------|
+| Wyse 5070 | Celeron J4105 or Pentium Silver J5005 | 2x DDR4 SO-DIMM | M.2 2260/2280 SATA, with eMMC on some configurations | Configurable rear I/O | 184 × 184 × 35.6 mm (1.21 L) | [User guide](docs/Dell/Wyse%205070%20Thin%20Client%20User%20Guide.pdf#page=32) |
+| Wyse 5070 Extended | Pentium Silver J5005 | 2x DDR4 SO-DIMM | M.2 2260/2280 SATA, with eMMC on some configurations | Low-profile PCIe expansion via riser. Dell offered a Radeon E9173. | 184 × 184 × 66 mm (2.23 L) | [User guide](docs/Dell/Wyse%205070%20Extended%20Thin%20Client%20User%20Guide.pdf#page=29) |
+
 ## Known Dell prototype boards
 
 | Model | Prototype details | Photos | Source |
@@ -771,6 +782,7 @@ todo
 | EliteDesk | 8 Mini G1i      | Flex I/O v3          |                            |          |        |                   |      | Ultra 200     | Q870    | 2x DDR5 5600 | 3 documented | [HP specs](https://support.hp.com/hk-en/document/ish_12167381-12167453-16) |
 | EliteDesk | 8 Mini G2i      | Two Flex I/O positions |                            |          |        |                   |      | Core Ultra Series 3 |         | 2x DDR5 up to 6400 | 3 documented | Optional discrete graphics. [HP QuickSpecs](https://h20195.www2.hp.com/v2/getpdf.aspx/c09235337.pdf) |
 |           |                 |                      |                            |          |        |                   |      |               |         |              |             |                                                          |
+| Z2 | Mini G9 | Flex I/O and PCIe 4.0 x8 (x16 mechanical) via riser on Performance models | | | | | | 12th–14th gen | W680 | 2x DDR5 SO-DIMM, ECC or non-ECC | 2 documented | Low-profile HP graphics cards use a model-specific rear bracket. [Maintenance and service guide](docs/HP/Z2%20Mini%20G9%20Maintenance%20and%20Service%20Guide.pdf#page=32) · [HP expansion specifications](https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/workstations/spec_z2_mini_g9.pdf#page=4) |
 | Z2        | Mini G1i        | Flex IO v?           |                            |          |        |                   |      | Ultra 200     | W880    | 2x DDR5 6400 | 2 / 2 ?     |                                                          |
 | Z2        | Mini G1a        |                      |                            |          |        |                   |      |               |         |              |             |                                                          |
 | ZGX       | Nano G1n        |                      |                            |          |        |                   |      | NVIDIA GB10   | SoC     | 128 GB unified LPDDR5X |             | M.2 2242 NVMe storage. [HP QuickSpecs](https://h20195.www2.hp.com/v2/getpdf.aspx/c09212373.pdf) |
@@ -793,6 +805,15 @@ todo
 | ?         | 260 G1          | None                 | ?                          | ?        | ?      | ?                 |      | 4th gen U     | SoC     | 2x DDR3L     | 1 / 1       |                                                          |
 
 -- note: don't forget random 700 models
+
+## HP t-series thin clients
+
+| Model | CPU | Memory | Storage | Card expansion | Chassis (without stand) | Documentation |
+|-------|-----|--------|---------|----------------|-------------------------|---------------|
+| t620 Plus | AMD GX-420CA | 2x DDR3L SO-DIMM | M.2 flash. Early configurations also documented mSATA. | Low-profile PCIe x4 (x16 mechanical) via riser | 240 × 219.7 × 65 mm (3.43 L) | [Hardware reference guide](docs/HP/t620%20Series%20Hardware%20Reference%20Guide.pdf#page=29) · [HP QuickSpecs, p. 3](https://www.hp.com/hpinfo/newsroom/press_kits/2013/HPDiscoverBarcelona/HP_t620_quick_specs.pdf#page=3) |
+| t730 | AMD RX-427BB | 2x DDR3L SO-DIMM | One M.2 flash storage socket | Low-profile PCIe x8 (x16 mechanical) via riser | 240 × 221 × 67 mm (3.55 L) | [QuickSpecs](docs/HP/t730%20Thin%20Client%20QuickSpecs.pdf#page=2) · [Hardware reference guide](docs/HP/t730%20Hardware%20Reference%20Guide.pdf) |
+| t740 | AMD Ryzen Embedded V1756B | 2x DDR4 SO-DIMM | Two M.2 storage sockets. One supports NVMe/eMMC and one supports SATA. | Low-profile PCIe x8 (x16 mechanical) via riser | 210 × 210 × 50 mm (2.21 L) | [QuickSpecs](docs/HP/t740%20Thin%20Client%20QuickSpecs.pdf#page=2) · [Hardware reference guide](docs/HP/t740%20Hardware%20Reference%20Guide.pdf) |
+| Elite t755 | AMD Ryzen Embedded V2546 | 2x DDR4 SO-DIMM | Two M.2 storage sockets for NVMe or eMMC | Low-profile PCIe x8 (x16 mechanical) | 210 × 210 × 50 mm (2.21 L) | [QuickSpecs](docs/HP/Elite%20t755%20Thin%20Client%20QuickSpecs.pdf#page=2) · [HP expansion specifications](https://support.hp.com/ca-en/document/ish_9808192-9808241-16) |
 
 ## Known HP prototype boards
 
